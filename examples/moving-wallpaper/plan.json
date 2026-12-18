@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "intake": {
+    "title": "",
+    "duration_seconds": 10,
+    "aspect_ratio": "9:16",
+    "backend": "ai-video",
+    "audio_policy": "relaxing music",
+    "identity_lock": true
+  },
+  "story": {
+    "event": "TBD",
+    "danger_or_turn": "",
+    "ending_change": "the sea looks pretty"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "duration_seconds": 7.0,
+      "shot_size": "wide",
+      "action": "placeholder",
+      "camera": "",
+      "audio": "TBD",
+      "transition": "cut",
+      "long_take_reason": ""
+    },
+    {
+      "id": "S01",
+      "duration_seconds": 5.0,
+      "shot_size": "",
+      "action": "TBD",
+      "camera": "",
+      "audio": "",
+      "transition": "",
+      "opening_motion_or_conflict": "generic drone footage",
+      "long_take_reason": ""
+    }
+  ],
+  "approvals": {
+    "first_frame": {"approved": false, "reference": "TODO"},
+    "identity_reference": {"approved": false, "reference": ""}
+  },
+  "review": {
+    "frames_checked": 0,
+    "verdict": "pending",
+    "defects": []
+  },
+  "delivery": {
+    "ready": false,
+    "format": "",
+    "path": ""
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "intake": {
+    "title": "Untitled video project",
+    "duration_seconds": 10,
+    "aspect_ratio": "9:16",
+    "backend": "ai-video",
+    "audio_policy": "ambient sound; no voiceover",
+    "identity_lock": true
+  },
+  "story": {
+    "event": "TODO - describe the event",
+    "danger_or_turn": "TODO - describe the danger or turn",
+    "ending_change": "TODO - describe the ending change"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "duration_seconds": 3.0,
+      "shot_size": "wide",
+      "action": "TODO - describe the action",
+      "camera": "TODO - describe the camera",
+      "audio": "TODO - describe the audio",
+      "transition": "cut",
+      "opening_motion_or_conflict": "TODO - describe the opening motion or conflict",
+      "long_take_reason": "",
+      "prompt": {"text": "TODO - write the shot prompt", "approved": false, "locked": false}
+    },
+    {
+      "id": "S02",
+      "duration_seconds": 3.0,
+      "shot_size": "medium",
+      "action": "TODO - describe the action",
+      "camera": "TODO - describe the camera",
+      "audio": "TODO - describe the audio",
+      "transition": "cut",
+      "opening_motion_or_conflict": "",
+      "long_take_reason": "",
+      "prompt": {"text": "TODO - write the shot prompt", "approved": false, "locked": false}
+    },
+    {
+      "id": "S03",
+      "duration_seconds": 4.0,
+      "shot_size": "close-up",
+      "action": "TODO - describe the action",
+      "camera": "TODO - describe the camera",
+      "audio": "TODO - describe the audio",
+      "transition": "cut",
+      "opening_motion_or_conflict": "",
+      "long_take_reason": "",
+      "prompt": {"text": "TODO - write the shot prompt", "approved": false, "locked": false}
+    }
+  ],
+  "approvals": {
+    "first_frame": {"approved": false, "reference": "assets/first-frame.png"},
+    "identity_reference": {"approved": false, "reference": "assets/identity.png"}
+  },
+  "review": {
+    "frames_checked": 0,
+    "verdict": "pending",
+    "defects": []
+  },
+  "delivery": {
+    "ready": false,
+    "format": "mp4",
+    "path": ""
+  }
+}

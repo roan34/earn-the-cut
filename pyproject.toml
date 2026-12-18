@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "earn-the-cut"
+version = "0.1.0"
+description = "Evidence gates (plan/generate/deliver) for AI-generated short videos, plus an agent skill; standard library only, no generation API calls. No story, no shot. No evidence, no delivery."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "jim"}]
+keywords = ["ai-video", "video-generation", "agent-skill", "evals", "gating"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+earn-the-cut = "earn_the_cut.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["earn_the_cut*"]

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "intake": {
+    "title": "The Keeper and the Storm",
+    "duration_seconds": 10,
+    "aspect_ratio": "9:16",
+    "backend": "ai-video",
+    "audio_policy": "wind, waves, match strike, lamp click; no voiceover",
+    "identity_lock": true
+  },
+  "story": {
+    "event": "the lighthouse lamp fails during a storm and the keeper relights it before the ship reaches the rocks",
+    "danger_or_turn": "the dark lamp puts the ship in danger; the keeper climbing the tower in the wind is the turn",
+    "ending_change": "a dark tower and open sea become a relit beam that guides the ship away"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "duration_seconds": 2.5,
+      "shot_size": "wide",
+      "action": "the lighthouse stands on a cliff while storm waves break against the rocks; the lamp is dark",
+      "camera": "static wide shot from the headland",
+      "audio": "wind and breaking waves",
+      "transition": "cut",
+      "opening_motion_or_conflict": "waves break against the cliff and the lamp stays dark — conflict opens the shot",
+      "long_take_reason": "",
+      "prompt": {
+        "text": "A wide shot of a stone lighthouse on a stormy cliff; waves break against the rocks; the beacon lamp is dark; wind and waves ambience",
+        "approved": true,
+        "locked": true
+      }
+    },
+    {
+      "id": "S02",
+      "duration_seconds": 3.0,
+      "shot_size": "medium",
+      "action": "the keeper climbs the tower stairs, gripping the railing as the wind shakes the lantern room",
+      "camera": "handheld medium shot following the keeper",
+      "audio": "wind gusts and creaking metal",
+      "transition": "cut",
+      "opening_motion_or_conflict": "the keeper's boots move up the stairs in the opening frames",
+      "long_take_reason": "",
+      "prompt": {
+        "text": "The keeper climbs the lighthouse tower stairs in a storm; wind shakes the lantern room; handheld medium shot",
+        "approved": true,
+        "locked": true
+      }
+    },
+    {
+      "id": "S03",
+      "duration_seconds": 2.0,
+      "shot_size": "close-up",
+      "action": "the keeper strikes a match and lights the lamp wick; the flame catches",
+      "camera": "extreme close-up of hands and flame",
+      "audio": "match strike and flame roar",
+      "transition": "cut",
+      "opening_motion_or_conflict": "the match head scrapes and flares in the opening frames",
+      "long_take_reason": "",
+      "prompt": {
+        "text": "Close-up of hands striking a match and lighting a lamp wick; flame catches; match strike sound",
+        "approved": true,
+        "locked": true
+      }
+    },
+    {
+      "id": "S04",
+      "duration_seconds": 2.5,
+      "shot_size": "wide",
+      "action": "the lamp beam sweeps across the sea and the ship turns away from the rocks",
+      "camera": "wide shot, lamp beam sweeping right to left",
+      "audio": "waves subsiding and a distant ship horn",
+      "transition": "fade out",
+      "opening_motion_or_conflict": "the beam sweeps across the dark water in the opening frames",
+      "long_take_reason": "",
+      "prompt": {
+        "text": "The lighthouse beam sweeps across the dark sea; a ship turns away from the rocks; distant horn",
+        "approved": true,
+        "locked": true
+      }
+    }
+  ],
+  "approvals": {
+    "first_frame": {"approved": true, "reference": "assets/first-frame.png"},
+    "identity_reference": {"approved": true, "reference": "assets/identity.png"}
+  },
+  "review": {
+    "frames_checked": 12,
+    "verdict": "pass",
+    "defects": []
+  },
+  "delivery": {
+    "ready": true,
+    "format": "mp4",
+    "path": "out/final.mp4"
+  }
+}
